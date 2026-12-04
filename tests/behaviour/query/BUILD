@@ -49,6 +49,7 @@ rust_test(
 
         "@typedb_behaviour//query/rbac:definition.feature",
         "@typedb_behaviour//query/rbac:grant.feature",
+        "@typedb_behaviour//query/rbac:user_groups.feature",
 
         "//server:config.yml",
     ],
